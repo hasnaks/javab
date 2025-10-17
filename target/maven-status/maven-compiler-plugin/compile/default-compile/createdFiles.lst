@@ -1,0 +1,12 @@
+com\ecosort\backend\config\SecurityConfig.class
+com\ecosort\backend\repository\SensorEventRepository.class
+com\ecosort\backend\controller\AuthController.class
+com\ecosort\backend\model\SensorEvent.class
+com\ecosort\backend\EcosortBackendApplication.class
+com\ecosort\backend\repository\UserRepository.class
+com\ecosort\backend\controller\BinController.class
+com\ecosort\backend\controller\SensorController.class
+com\ecosort\backend\model\User.class
+com\ecosort\backend\model\Bin.class
+com\ecosort\backend\repository\BinRepository.class
+com\ecosort\backend\config\DataInitializer.class
